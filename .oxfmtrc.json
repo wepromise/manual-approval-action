@@ -11,5 +11,5 @@
   "arrowParens": "always",
   "bracketSameLine": false,
   "bracketSpacing": true,
-  "ignorePatterns": ["node_modules", "dist", "coverage", ".licenses"]
+  "ignorePatterns": ["node_modules", "dist", "coverage"]
 }
